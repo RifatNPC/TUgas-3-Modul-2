@@ -1,48 +1,5 @@
 import java.util.Scanner;
 
-class Ticket {
-    private String jenisTiket;
-    private double harga;
-
-    public Ticket(String jenisTiket, double harga) {
-        this.jenisTiket = jenisTiket;
-        this.harga = harga;
-    }
-
-    public String getJenisTiket() {
-        return jenisTiket;
-    }
-
-    public double getHarga() {
-        return harga;
-    }
-}
-
-class Pemesanan {
-    private Ticket tiket;
-    private int jumlah;
-
-    public Pemesanan(Ticket tiket, int jumlah) {
-        this.tiket = tiket;
-        this.jumlah = jumlah;
-    }
-
-    // 🧮 Rumus perhitungan total (bisa dijadikan Custom Live Template)
-    public double hitungTotal() {
-        double total = tiket.getHarga() * jumlah;
-        return total;
-    }
-
-    public void tampilkanNota() {
-        System.out.println("===== NOTA PEMESANAN TIKET =====");
-        System.out.println("Jenis Tiket : " + tiket.getJenisTiket());
-        System.out.println("Harga Satuan: Rp " + tiket.getHarga());
-        System.out.println("Jumlah Tiket: " + jumlah);
-        System.out.println("---------------------------------");
-        System.out.println("Total Bayar : Rp " + hitungTotal());
-    }
-}
-
 public class PemesananTiketApp {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
